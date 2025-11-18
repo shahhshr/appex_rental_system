@@ -1,0 +1,29 @@
+app = "project-phases-apex-main"
+primary_region = "yyz"
+
+[build]
+  [build.args]
+    PHP_VERSION = "8.2"
+    NODE_VERSION = "18"
+
+[env]
+  APP_ENV = "production"
+  LOG_CHANNEL = "stderr"
+  LOG_LEVEL = "info"
+ LOG_STDERR_FORMATTER = 'Monolog\Formatter\JsonFormatter'
+
+  SESSION_DRIVER = "cookie"
+  SESSION_SECURE_COOKIE = "true"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

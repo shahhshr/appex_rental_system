@@ -9,13 +9,13 @@
 
                     <div class="card-body">
                         <h3>Welcome to {{ config('app.name', 'Laravel') }}</h3>
-                        <p>This is a simple about page for our application. Here you can add information about your company, team, or project.</p>
+                        <p>This is a Apex Rental System where you can book vehicle.</p>
 
                         <h5>Our Mission</h5>
-                        <p>To provide excellent service and build amazing web applications using Laravel.</p>
+                        <p>To provide excellent service and build amazing web applications.</p>
 
                         <h5>Contact Information</h5>
-                        <p>Email: info@example.com</p>
+                        <p>Email: Apexrentalsysytem@gmail.com</p>
                         <p>Phone: +1 (555) 123-4567</p>
                     </div>
                 </div>
